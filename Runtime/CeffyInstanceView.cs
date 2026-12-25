@@ -70,6 +70,7 @@ namespace Ceffy
             instance = GetComponent<CeffyInstance>();
             rawImage = GetComponent<RawImage>();
             rectTransform = transform as RectTransform;
+            useGUILayout = false; // OnGUI only reads keys. The layout pass would allocate every frame.
             rawImage.texture = GetTransparentTexture();
             SetupBrowserMaterial();
         }
